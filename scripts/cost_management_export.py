@@ -88,11 +88,11 @@ def call_with_throttle_retry(operation: Callable[[], Any], describe: str) -> Any
             attempt += 1
 
 
-def _next_page(client, next_link: str):
+def _next_page(client, next_link: str, body: dict = _QUERY):
     """Re-POST the query body to nextLink; the SDK exposes no pager for QueryResult."""
     from azure.mgmt.costmanagement.models import QueryResult
 
-    response = client.send_request(HttpRequest("POST", next_link, json=_QUERY))
+    response = client.send_request(HttpRequest("POST", next_link, json=body))
     if response.status_code == 204:
         return None
     if response.status_code != 200:

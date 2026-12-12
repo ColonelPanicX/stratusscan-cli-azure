@@ -124,7 +124,7 @@ GOVERNANCE_EXPORTERS = [
     ("RBAC Role Definitions",          "role_definitions_export.py"),
     ("Managed Identities",             "managed_identities_export.py"),
     ("Cost Management (Month-to-Date)", "cost_management_export.py"),
-    ("Billing Monthly Spend (13 months)", "billing_monthly_spend_export.py"),
+    ("Billing Monthly Spend (12 months)", "billing_monthly_spend_export.py"),
 ]
 
 MONITORING_EXPORTERS = [

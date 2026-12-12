@@ -324,5 +324,5 @@ def test_a_single_exporter_menu_run_covers_all_subscriptions_once_when_tenant_sc
 
 
 def test_billing_exporter_is_registered_and_tenant_scoped():
-    assert ("Billing Monthly Spend (13 months)", "billing_monthly_spend_export.py") in stratusscan.GOVERNANCE_EXPORTERS
+    assert ("Billing Monthly Spend (12 months)", "billing_monthly_spend_export.py") in stratusscan.GOVERNANCE_EXPORTERS
     assert "billing_monthly_spend_export.py" in stratusscan.TENANT_SCOPED_EXPORTERS
