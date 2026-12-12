@@ -54,3 +54,8 @@ htmlcov/
 dist/
 build/
 *.egg-info/
+
+# Agent instruction files: never committed (Nick, 12.11.2026; ~/code/.collab/playbooks/github-playbook.md)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
